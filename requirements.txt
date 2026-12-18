@@ -1,0 +1,7 @@
+# Only needed for the relief, mountain pass and text generators.
+fonttools>=4.55,<5
+freetype-py>=2.5,<3
+numpy>=1.26,<3
+pillow>=10,<14
+shapely>=2.1,<3
+uharfbuzz>=0.45,<1
